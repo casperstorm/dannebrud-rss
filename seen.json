@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T20:45:38.168Z",
+  "updatedAt": "2026-12-01T06:00:59.928Z",
   "feeds": [
     "AdvokatWatch",
     "AgriWatch",
@@ -549,6 +549,11 @@
     "https://www.tv2fyn.dk/odense/cyberangreb-mod-fynskbaseret-virksomhed-pavirker-digitaliseringsstyrelsen-fa475",
     "https://politiken.dk/danmark/art11080511/Konsekvenserne-af-stort-sikkerhedsbrud-hos-teleudbyder-breder-sig",
     "https://www.dr.dk/nyheder/indland/sms-beskeder-fra-det-offentlige-beroert-af-cyberangreb",
-    "https://www.berlingske.dk/internationalt/storbritanniens-premierminister-advarer-mod-kritisk-ai-punkt?referrer=RSS"
+    "https://www.berlingske.dk/internationalt/storbritanniens-premierminister-advarer-mod-kritisk-ai-punkt?referrer=RSS",
+    "https://www.version2.dk/artikel/advarede-om-hackerangreb-mod-private-solceller-nu-traekker-bestyrelsesformand-i-land",
+    "https://ing.dk/artikel/advarede-om-hackerangreb-mod-private-solceller-nu-traekker-bestyrelsesformand-i-land",
+    "https://politiken.dk/viden/tech/art11080675/Storbritanniens-premierminister-advarer-mod-kritisk-AI-punkt",
+    "https://borsen.dk/nyheder/udland/storbritanniens-premierminister-advarer-mod-kritisk-ai-punkt",
+    "https://y.dk/burnham-efter-ai-angreb-kraever-akut-international-aftale"
   ]
 }
