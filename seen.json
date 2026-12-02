@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T18:15:45.945Z",
+  "updatedAt": "2026-12-02T18:30:52.754Z",
   "feeds": [
     "AdvokatWatch",
     "AgriWatch",
@@ -576,6 +576,10 @@
     "https://www.tvmidtvest.dk/midt-og-vestjylland/forsyningsselskab-advarer-kunder-om-datalaek-f752e",
     "https://www.tv2kosmopol.dk/metropolen/kunders-data-laekket-under-dataangreb-764cf",
     "https://ekstrabladet.dk/nyheder/samfund/power-udsat-for-datalaek-nu-advarer-de-kunderne/11372882",
-    "https://www.tv2bornholm.dk/bornholm/nu-advarer-kommunen-alle-bornholmere-d145d"
+    "https://www.tv2bornholm.dk/bornholm/nu-advarer-kommunen-alle-bornholmere-d145d",
+    "https://www.berlingske.dk/danmark/power-advarer-kunder-om-svindelforsoeg-efter-datalaek-i-oktober?referrer=RSS",
+    "https://politiken.dk/danmark/forbrug/art11084267/Power-advarer-kunder-om-svindelfors%C3%B8g-efter-datal%C3%A6k-i-oktober",
+    "https://detailwatch.dk/nyheder/elektronik/article19890794.ece?utm_source=Feed&utm_medium=latest",
+    "https://www.tv2ostjylland.dk/oestjylland/kunders-data-laekket-under-dataangreb-6884a"
   ]
 }
