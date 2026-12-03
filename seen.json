@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T20:01:02.259Z",
+  "updatedAt": "2026-12-03T20:15:36.575Z",
   "feeds": [
     "AdvokatWatch",
     "AgriWatch",
@@ -600,6 +600,9 @@
     "https://www.berlingske.dk/danmark/hackere-har-faaet-fat-i-personoplysninger-fra-abonnenter-paa-ni-danske-medier?referrer=RSS",
     "https://borsen.dk/nyheder/virksomheder/hackere-har-faet-fat-i-personoplysninger-fra-abonnenter-pa-ni-danske-medier",
     "https://mediawatch.dk/Medienyt/Aviser/article19894995.ece?utm_source=Feed&utm_medium=latest",
-    "https://www.tv2ostjylland.dk/aarhus/oplysninger-pa-kunder-hos-flere-medier-er-laekket-ff700"
+    "https://www.tv2ostjylland.dk/aarhus/oplysninger-pa-kunder-hos-flere-medier-er-laekket-ff700",
+    "https://www.dr.dk/nyheder/indland/hackere-har-haft-adgang-til-jp-politikens-hus-kundedatabase",
+    "https://www.berlingske.dk/danmark/hackere-har-faaet-fat-i-personoplysninger-fra-ni-danske-medier?referrer=RSS",
+    "https://www.berlingske.dk/samfund/uvedkommende-er-brudt-ind-i-it-systemer-hos-jppolitikens-hus?referrer=RSS"
   ]
 }
