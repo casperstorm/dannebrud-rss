@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T06:01:02.344Z",
+  "updatedAt": "2026-12-04T06:15:40.637Z",
   "feeds": [
     "AdvokatWatch",
     "AgriWatch",
@@ -607,6 +607,10 @@
     "https://www.computerworld.dk/art/297964/danmarks-stoerste-mediehus-hacket-kunders-personlige-data-er-stjaalet?utm_source=RSS&utm_medium=RSS&utm_campaign=RSS",
     "https://itwatch.dk/ITNyt/teknologi/article19895268.ece?utm_source=Feed&utm_medium=latest",
     "https://www.tv2kosmopol.dk/metropolen/gls-ramt-af-sikkerhedsbrud-c6a59",
-    "https://www.tvsyd.dk/kolding/fragtfirma-advarer-kunder-efter-sikkerhedsbrud-9f2c8"
+    "https://www.tvsyd.dk/kolding/fragtfirma-advarer-kunder-efter-sikkerhedsbrud-9f2c8",
+    "https://ekstrabladet.dk/nyheder/samfund/gls-ramt-af-databrud/11374385",
+    "https://y.dk/mobilnumre-hos-gls-er-blevet-hacket",
+    "https://www.tv2east.dk/sjaelland-og-oeerne/uvedkommende-har-faet-adgang-til-gls-kunders-mobilnumre-e4700",
+    "https://www.tvmidtvest.dk/midt-og-vestjylland/gls-ramt-af-sikkerhedsbrud-96ade"
   ]
 }
