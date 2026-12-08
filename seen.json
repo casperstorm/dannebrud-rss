@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:15:35.738Z",
+  "updatedAt": "2026-12-08T10:30:48.440Z",
   "feeds": [
     "AdvokatWatch",
     "AgriWatch",
@@ -680,6 +680,10 @@
     "https://detailwatch.dk/nyheder/ecommerce/article19905028.ece?utm_source=Feed&utm_medium=latest",
     "https://via.ritzau.dk/pressemeddelelse/15309815/mere-end-kvart-million-kunder-far-bedre-beskyttelse-mod-digital-svindel?lang=da",
     "https://www.tv2ostjylland.dk/favrskov/forsyningsselskab-advarer-kunder-pa-sms-1f241",
-    "https://borsen.dk/nyheder/samfund/borsen-ramt-af-cyberangreb"
+    "https://borsen.dk/nyheder/samfund/borsen-ramt-af-cyberangreb",
+    "https://www.berlingske.dk/business/cyberangreb-lagde-boersens-hjemmeside-ned-i-knap-to-timer?referrer=RSS",
+    "https://politiken.dk/kultur/medier/art11090276/Cyberangreb-lagde-stor-avis-ned-i-knap-to-timer",
+    "https://mediawatch.dk/Medienyt/Aviser/article19906057.ece?utm_source=Feed&utm_medium=latest",
+    "https://www.tv2kosmopol.dk/koebenhavn/medie-ramt-af-ddos-angreb-f2973"
   ]
 }
