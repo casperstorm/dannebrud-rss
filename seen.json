@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:45:43.529Z",
+  "updatedAt": "2026-12-08T11:01:00.884Z",
   "feeds": [
     "AdvokatWatch",
     "AgriWatch",
@@ -685,6 +685,8 @@
     "https://politiken.dk/kultur/medier/art11090276/Cyberangreb-lagde-stor-avis-ned-i-knap-to-timer",
     "https://mediawatch.dk/Medienyt/Aviser/article19906057.ece?utm_source=Feed&utm_medium=latest",
     "https://www.tv2kosmopol.dk/koebenhavn/medie-ramt-af-ddos-angreb-f2973",
-    "https://mediawatch.dk/Medienyt/Aviser/article40158107.ece?utm_source=Feed&utm_medium=latest"
+    "https://mediawatch.dk/Medienyt/Aviser/article40158107.ece?utm_source=Feed&utm_medium=latest",
+    "https://www.dr.dk/nyheder/seneste/boersens-hjemmeside-lagt-ned-i-cyberangreb",
+    "https://www.cert.dk/news/2026-12-08/Fortra-tilbagekalder-alle-Cobalt-Strike-licenser-efter-cyberangreb"
   ]
 }
